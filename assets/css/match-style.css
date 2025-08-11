@@ -1,0 +1,118 @@
+@import url("https://fonts.googleapis.com/css?family=Poppins:300,400,600&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(-45deg, #45f3ff, #ff2770, #25252b, #2d2d39);
+  background-size: 400% 400%;
+  animation: bgMove 10s ease infinite;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 20px;
+}
+
+@keyframes bgMove {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  text-align: center;
+}
+
+.title {
+  font-size: 2.5em;
+  margin-bottom: 40px;
+  text-shadow: 0 0 5px #fff;
+}
+
+.match-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 20px;
+}
+
+.match-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+  transition: 0.3s;
+  animation: fadeIn 1s ease forwards;
+  opacity: 0;
+}
+
+.match-card h3 {
+  font-size: 1.5em;
+  margin-bottom: 10px;
+  color: #45f3ff;
+}
+
+.match-card p {
+  margin: 10px 0;
+  font-size: 1em;
+}
+
+.match-card p span {
+  color: #ff2770;
+  font-weight: 600;
+}
+
+.match-card i {
+  margin-right: 8px;
+  color: #fff;
+}
+
+.btn-swap {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  border-radius: 30px;
+  background: #45f3ff;
+  color: #111;
+  text-decoration: none;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+.btn-swap:hover {
+  background: #ff2770;
+  color: #fff;
+  box-shadow: 0 0 15px #ff2770;
+}
+
+.back-btn {
+  margin-top: 50px;
+}
+
+.back-btn a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.1em;
+  transition: 0.3s;
+}
+
+.back-btn a:hover {
+  color: #45f3ff;
+  text-shadow: 0 0 5px #45f3ff;
+}
+
+.no-match {
+  font-size: 1.2em;
+  margin-top: 40px;
+  color: #ccc;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}

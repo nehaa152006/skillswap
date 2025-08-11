@@ -1,0 +1,81 @@
+@import url("https://fonts.googleapis.com/css?family=Poppins:300,400,600&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #25252b, #45f3ff, #ff2770, #2d2d39);
+  background-size: 400% 400%;
+  animation: bgPulse 8s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #fff;
+}
+
+@keyframes bgPulse {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+.container {
+  max-width: 550px;
+  width: 90%;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+  animation: fadeIn 1.2s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(30px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+h2 {
+  font-size: 2em;
+  margin-bottom: 25px;
+  line-height: 1.4;
+}
+
+.status-box.success {
+  border: 3px solid #45f3ff;
+}
+
+.status-box.reject {
+  border: 3px solid #ff2770;
+}
+
+.status-box.error {
+  border: 3px solid #f3c623;
+}
+
+.status-box i {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  display: block;
+}
+
+.btn-back {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  border-radius: 30px;
+  background: #45f3ff;
+  color: #111;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-back:hover {
+  background: #ff2770;
+  color: #fff;
+  box-shadow: 0 0 15px #ff2770;
+}

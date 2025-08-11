@@ -1,0 +1,132 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #25252b, #45f3ff, #ff2770, #2d2d39);
+  background-size: 400% 400%;
+  animation: bgAnimate 8s ease infinite;
+  color: #fff;
+}
+
+@keyframes bgAnimate {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+.container {
+  max-width: 650px;
+  margin: 60px auto;
+  background: rgba(255,255,255,0.05);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.5);
+  backdrop-filter: blur(18px);
+  animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(30px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #45f3ff;
+}
+
+textarea, input[type="text"], input[type="file"] {
+  width: 100%;
+  padding: 12px 20px;
+  border: 2px solid #fff;
+  border-radius: 12px;
+  background: rgba(0,0,0,0.15);
+  color: #fff;
+  margin-bottom: 20px;
+  outline: none;
+  transition: 0.3s;
+}
+
+textarea {
+  height: 120px;
+  resize: none;
+}
+
+textarea::placeholder,
+input::placeholder {
+  color: #aaa;
+}
+
+textarea:focus, 
+input[type="text"]:focus {
+  border-color: #45f3ff;
+  box-shadow: 0 0 10px #45f3ff;
+}
+
+button[type="submit"] {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 30px;
+  background: #45f3ff;
+  color: #111;
+  font-weight: 600;
+  width: 100%;
+  transition: 0.4s;
+}
+
+button[type="submit"]:hover {
+  background: #45f3ff;
+  box-shadow: 0 0 15px #45f3ff, 0 0 40px #45f3ff;
+  transform: translateY(-2px);
+}
+
+img {
+  display: block;
+  margin: 10px auto 20px;
+  border-radius: 50%;
+  border: 4px solid #45f3ff;
+  box-shadow: 0 0 15px #45f3ff;
+  transition: 0.4s;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+label {
+  font-weight: 500;
+  margin-bottom: 5px;
+  display: inline-block;
+}
+
+.alert, .success {
+  padding: 12px 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.alert {
+  background: #ff2770;
+  color: #fff;
+}
+
+.success {
+  background: #45f3ff;
+  color: #111;
+}
+
+a {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  color: #fff;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #45f3ff;
+  text-shadow: 0 0 5px #45f3ff;
+}

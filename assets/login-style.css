@@ -1,0 +1,95 @@
+/* Cute pink login page styling */
+
+body {
+  background: linear-gradient(135deg, #fceff9, #ffe6f1);
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 420px;
+  background: #ffffff;
+  padding: 40px 30px;
+  margin: 70px auto;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(214, 51, 132, 0.2);
+  text-align: center;
+  animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+  color: #d63384;
+  font-weight: 700;
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+form input[type="email"],
+form input[type="password"] {
+  width: 100%;
+  padding: 14px;
+  margin: 14px 0;
+  border: 1px solid #ffc0cb;
+  border-radius: 30px;
+  outline: none;
+  transition: 0.3s;
+  font-size: 15px;
+}
+
+form input[type="email"]:focus,
+form input[type="password"]:focus {
+  border-color: #d63384;
+  box-shadow: 0 0 5px #f8a6c1;
+}
+
+form button {
+  background: linear-gradient(45deg, #d63384, #e75492);
+  color: #fff;
+  border: none;
+  padding: 14px;
+  width: 100%;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+form button:hover {
+  background: linear-gradient(45deg, #a81f61, #c83274);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(214, 51, 132, 0.3);
+}
+
+a {
+  color: #d63384;
+  text-decoration: none;
+  font-weight: 500;
+  display: inline-block;
+  margin-top: 18px;
+  transition: 0.3s;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #a81f61;
+}
+
+.alert {
+  padding: 12px;
+  background-color: #f44336;
+  color: white;
+  margin-bottom: 18px;
+  border-radius: 8px;
+}
+
+.success {
+  background-color: #4CAF50;
+}
